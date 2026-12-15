@@ -1,0 +1,37 @@
+/* Class Selectors for Teams */
+.crimson {
+    color: crimson;
+}
+
+.green-team {
+    color: green;
+}
+
+.maize {
+    color: #ffcb05; /* Official Michigan Maize hex code */
+}
+
+.red-team {
+    color: red;
+}
+
+.burnt-orange {
+    color: #bf5700; /* Official Texas Burnt Orange hex code */
+}
+
+/* ID Selectors for Buttons */
+#yesButton {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#noButton {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
